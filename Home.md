@@ -62,7 +62,9 @@ Currently, the tool uses the following ports:
 
 ## Installation Process
 
-From https://build.opensuse.org/project/show/systemsmanagement:Uyuni:healthcheck:Stable, add the corresponding repository for your system OS and install the `mgr-health-check` package. For example, in Tumbleweed:
+From https://build.opensuse.org/project/show/systemsmanagement:Uyuni:healthcheck:Stable, add the corresponding repository for your system OS and install the `mgr-health-check` package.
+
+For example, in Tumbleweed:
 
 ```console
 # zypper ar https://download.opensuse.org/repositories/systemsmanagement:/Uyuni:/healthcheck:/Stable/openSUSE_Tumbleweed/systemsmanagement:Uyuni:healthcheck:Stable.repo
