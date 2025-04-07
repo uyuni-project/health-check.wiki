@@ -107,8 +107,9 @@ Options:
   --help                         Show this message and exit.
 
 Commands:
+  clean  Remove images for Health Check containers
   start  Start execution of Health Check
-  stop   Stop execution of Health Check and clean containers
+  stop   Stop execution of Health Check and remove containers
 ```
 
 ### Navigating Grafana
@@ -122,6 +123,10 @@ In the left `Home` menu, click **Dashboards**, then click **Supportconfig with L
 
 If you see any alerts firing, click **View alert rule** next to the alert, then click **Details**. Alerts typically have a summary that explains why the alert is firing.
 
+To turn off and stop the health check containers, just run:
+```console
+$ mgr-health-check stop
+```
 ## FAQ and Troubleshooting
 
 ### I don't see any logs in Grafana
