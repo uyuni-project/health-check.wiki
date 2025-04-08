@@ -13,7 +13,7 @@ Based on the supportconfig, use Health Check to:
 - Visualize state of the analyzed system.
 - Parse the configuration of the system and detect possibly incorrect configuration values.
 
-Because Health Check is disconnected from a live Uyuni or SUSE Multi Linux Manager node, all data is based on the supportconfig. When you make a modification to your configuration and want to verify the correctness to the modification, you must:
+Because Health Check is disconnected from a live Uyuni or SUSE Multi-Linux Manager node, all data is based on the supportconfig. When you make a modification to your configuration and want to verify the correctness to the modification, you must:
 
 - Take a new supportconfig
 - Reprovision the Health Check tool
