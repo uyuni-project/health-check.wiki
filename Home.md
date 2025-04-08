@@ -71,6 +71,13 @@ For example, in openSUSE Tumbleweed:
 # zypper ref
 # zypper in mgr-health-check
 ```
+For other operating systems:
+- SUSE Linux Enterprise 15 SP5 Family:
+  https://download.opensuse.org/repositories/systemsmanagement:/Uyuni:/healthcheck:/Stable/15.5/systemsmanagement:Uyuni:healthcheck:Stable.repo
+- SUSE Linux Enterprise 15 SP6 Family and openSUSE Leap 15.6 Family:
+  https://download.opensuse.org/repositories/systemsmanagement:/Uyuni:/healthcheck:/Stable/15.6/systemsmanagement:Uyuni:healthcheck:Stable.repo
+- SUSE Linux Enterprise 15 SP7:
+  https://download.opensuse.org/repositories/systemsmanagement:/Uyuni:/healthcheck:/Stable/15.7/systemsmanagement:Uyuni:healthcheck:Stable.repo
 
 ## Usage
 
