@@ -13,7 +13,7 @@ Based on the supportconfig, use Health Check to:
 - Visualize state of the analyzed system.
 - Parse the configuration of the system and detect possibly incorrect configuration values.
 
-Because Health Check is disconnected from a live Uyuni or SUSE Multi Linux Manager (MLM) node, all data is based on the supportconfig. When you make a modification to your configuration and want to verify the correctness to the modification, you must:
+Because Health Check is disconnected from a live Uyuni or SUSE Multi Linux Manager node, all data is based on the supportconfig. When you make a modification to your configuration and want to verify the correctness to the modification, you must:
 
 - Take a new supportconfig
 - Reprovision the Health Check tool
@@ -74,11 +74,11 @@ For example, in openSUSE Tumbleweed:
 
 ## Usage
 
-To start the tool, first generate a supportconfig from your Uyuni or MLM server, and unzip the supportconfig into a directory, for example `/tmp/supportconfig`.
+To start the tool, first generate a supportconfig from your Uyuni or SUSE Multi-Linux Manager server, and unzip the supportconfig into a directory, for example `/tmp/supportconfig`.
 
 > [!NOTE]
-> The Health Check tool requires the MLM supportconfig plugin for a large part of its functionality.
-> Ensure you have installed the MLM supportconfig plugin before generating the supportconfig.
+> The Health Check tool requires the SUSE Multi-Linux Manager supportconfig plugin for a large part of its functionality.
+> Ensure you have installed the SUSE Multi-Linux Manager supportconfig plugin before generating the supportconfig.
 
 Then, use the `start` command to start the Health Check tool:
 
@@ -142,7 +142,7 @@ There are multiple causes for this issue, for example:
 - There is a bug in our collecting or filtering mechanisms.
 
 > [!NOTE]
-> Promptail only parses log files specific to Uyuni and MLM, such as Salt logs, HTTPd logs, MLM-specific logs, and similar.
+> Promptail only parses log files specific to Uyuni and SUSE Multi-Linux Manager, such as Salt logs, HTTPd logs, SUSE Multi-Linux Manager specific logs, and similar.
 > Promptail does **not** parse all log files. For example, journalctl logs are not parsed.
 > It is possible the system is experiencing errors even when Grafana shows no errors.
 
