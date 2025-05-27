@@ -83,7 +83,13 @@ For other operating systems, use the corresponding repository:
 
 ## Usage
 
-To start the tool, first generate a supportconfig from your Uyuni or SUSE Multi-Linux Manager server, and unzip the supportconfig into a directory, for example `/tmp/supportconfig`.
+To start the tool, first generate a supportconfig from your Uyuni or SUSE Multi-Linux Manager server.
+
+The supportconfig should be generated either from inside the "uyuni-server" container using the `supportconfig` command, or alternatively from the server host using `mgradm support config`.
+
+Keep in mind that when using `mgradm support config` to generate a supportconfig, the generated tarball will contain a set of other tarballs inside it. This is because it contains a supportconfig from the server host itself and another one from inside the "uyuni-server" container.
+
+Be sure that you pass the extracted "uyuni-server" container supportconfig, when calling `mgr-health-check`.
 
 > [!NOTE]
 > The Health Check tool requires the SUSE Multi-Linux Manager supportconfig plugin for a large part of its functionality.
@@ -92,7 +98,7 @@ To start the tool, first generate a supportconfig from your Uyuni or SUSE Multi-
 Then, use the `start` command to start the Health Check tool:
 
 ```
-$ mgr-health-check -s /tmp/supportconfig start
+$ mgr-health-check -s /path/to/supportconfig start
 ```
 
 The previous command configures Grafana to filter logs from the past 7 days by default. Use the `--since` parameter to modify the default time window.
@@ -100,7 +106,7 @@ The previous command configures Grafana to filter logs from the past 7 days by d
 The following command configures the default Grafana window to one year:
 
 ```
-$ mgr-health-check -s /tmp/supportconfig --since 365 start
+$ mgr-health-check -s /path/to/supportconfig --since 365 start
 ```
 
 See the full help:
