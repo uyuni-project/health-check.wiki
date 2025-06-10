@@ -59,8 +59,10 @@ Currently, the tool uses the following ports:
 |supportconfig_exporter|`9000`|`9000`|
 
 
-> [!CAUTION]
-> All ports bind to all network interfaces, and expose potentially sensitive data.
+> [!NOTE]
+> All ports bind to localhost only. Use the `-p` or `--public` option to bind to all network interfaces:
+> `$ mgr-health-check -s /path/to/supportconfig start -p`
+> In such cases, be careful not to expose sensitive supportconfig data online. 
 
 ## Installation Process
 
