@@ -108,7 +108,7 @@ The previous command configures Grafana to filter logs from the past 7 days by d
 The following command configures the default Grafana window to one year:
 
 ```
-$ mgr-health-check -s /path/to/supportconfig --since 365 start
+$ mgr-health-check -s /path/to/supportconfig start --since 365
 ```
 
 See the full help:
