@@ -131,6 +131,28 @@ Commands:
   stop   Stop execution of Health Check and remove containers
 ```
 
+And the help of each command, for example:
+
+```
+$ mgr-health-check start --help
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                                Health Check                                ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+Usage: mgr-health-check start [OPTIONS]
+
+  Start execution of Health Check
+
+  Build the necessary containers, deploy them, get the metrics and display
+  them
+
+Options:
+  --since INTEGER       Show logs from last X days (default: 7)
+  --from_datetime TEXT  Look for logs from this date (in ISO 8601 format)
+  --to_datetime TEXT    Exclude logs after this date (in ISO 8601 format)
+  -p, --public          Expose ports on all interfaces (0.0.0.0)
+  --help                Show this message and exit.
+```
+
 ### Navigating Grafana
 
 When Health Check finishes deploying the Health Check tool, open `localhost:3000` in your web browser to see the Grafana interface.
